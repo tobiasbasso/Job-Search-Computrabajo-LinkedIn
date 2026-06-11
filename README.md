@@ -8,8 +8,9 @@ pip install selenium
 - El codigo no recopila datos asi que es 100% seguro. 
 # !Advertencias!
 - El buscadorComputrabajo no pide credenciales por que no las necesita, es mejor asi para evitar que se bloquee la cuenta. 
-- No abrir todos los  links rapidamente ya que tambien saltan alertas de que estan usando un bot. Y les pueden pausar la cuenta. 
-- En el caso de que el programa no cargue las credenciales de linkedin, deben seleccionar inspeccionar en el campo de email y contrasena y ver que el ID de la etiqueta no se haya modificado, en caso de ser asi, copiar y modificarlo en el codigo para email y contrasena. 
+- No abrir todos los  links del .txt rapidamente ya que tambien saltan alertas de que estan usando un bot. Y les pueden pausar la cuenta. 
+- En el caso de que el programa no cargue las credenciales de linkedin, deben seleccionar inspeccionar en el campo de email y contrasena y ver que el ID de la etiqueta no se haya modificado, en caso de ser asi, copiar y modificarlo en el codigo para email y contrasena.
+- Por lo general los archivos de texto con los links se encuentra en la misma carpeta contenedora que el codigo. 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------
 Espero que les sirva a muchos, otra recomendacion es crear un cv para cada oferta y no usar siempre el mismo, se puede usar IA copiando la descripcion de la oferta y nuestro CV para que la modifique cumpliendo  con lo que se necesita. 
